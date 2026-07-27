@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doont — Mobile Recharge</title>
+  <meta name="description" content="Recharge Jio, Airtel, BSNL, and Vodafone. Plans from ₹300 for 3 months." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="topbar">
+      <a class="logo" href="#top" aria-label="Doont home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        Doont
+      </a>
+      <a class="topbar-cta" href="#recharge">Recharge now</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-atmosphere" aria-hidden="true">
+          <div class="wave wave-1"></div>
+          <div class="wave wave-2"></div>
+          <div class="wave wave-3"></div>
+          <div class="hero-glow"></div>
+        </div>
+        <div class="hero-content">
+          <p class="brand-lockup">Doont</p>
+          <h1 id="hero-title">Mobile recharge, done in a breath.</h1>
+          <p class="hero-lead">Pick your network, choose a plan, and top up in seconds.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#operators">Choose network</a>
+            <a class="btn btn-ghost" href="#plans">View plans</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section operators" id="operators" aria-labelledby="operators-title">
+        <div class="section-inner">
+          <h2 id="operators-title">Your network</h2>
+          <p class="section-lead">Select Jio, Airtel, BSNL, or Vodafone to continue.</p>
+          <div class="operator-grid" role="radiogroup" aria-label="Mobile operators">
+            <button type="button" class="operator-option" role="radio" aria-checked="false" data-operator="jio">
+              <span class="operator-logo jio-logo" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="56" height="56">
+                  <circle cx="32" cy="32" r="30" fill="#0A2885"/>
+                  <text x="32" y="38" text-anchor="middle" fill="#fff" font-family="Syne, sans-serif" font-weight="800" font-size="20">Jio</text>
+                </svg>
+              </span>
+              <span class="operator-name">Jio</span>
+            </button>
+            <button type="button" class="operator-option" role="radio" aria-checked="false" data-operator="airtel">
+              <span class="operator-logo airtel-logo" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="56" height="56">
+                  <circle cx="32" cy="32" r="30" fill="#E40000"/>
+                  <path d="M18 42 L32 18 L46 42 H39 L32 30 L25 42 Z" fill="#fff"/>
+                </svg>
+              </span>
+              <span class="operator-name">Airtel</span>
+            </button>
+            <button type="button" class="operator-option" role="radio" aria-checked="false" data-operator="bsnl">
+              <span class="operator-logo bsnl-logo" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="56" height="56">
+                  <circle cx="32" cy="32" r="30" fill="#FF6600"/>
+                  <text x="32" y="30" text-anchor="middle" fill="#fff" font-family="Syne, sans-serif" font-weight="800" font-size="11">BSNL</text>
+                  <text x="32" y="44" text-anchor="middle" fill="#003399" font-family="Figtree, sans-serif" font-weight="700" font-size="8">CONNECTING INDIA</text>
+                </svg>
+              </span>
+              <span class="operator-name">BSNL</span>
+            </button>
+            <button type="button" class="operator-option" role="radio" aria-checked="false" data-operator="vodafone">
+              <span class="operator-logo vodafone-logo" aria-hidden="true">
+                <svg viewBox="0 0 64 64" width="56" height="56">
+                  <circle cx="32" cy="32" r="30" fill="#E60000"/>
+                  <path d="M32 16c-6 8-10 14-10 20a10 10 0 0020 0c0-6-4-12-10-20z" fill="#fff"/>
+                </svg>
+              </span>
+              <span class="operator-name">Vodafone</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section plans" id="plans" aria-labelledby="plans-title">
+        <div class="section-inner">
+          <h2 id="plans-title">Recharge plans</h2>
+          <p class="section-lead">Simple validity packs — pick the duration that fits you.</p>
+          <div class="plan-grid" role="radiogroup" aria-label="Recharge plans">
+            <button type="button" class="plan-option" role="radio" aria-checked="false" data-plan="3" data-price="300">
+              <span class="plan-duration">3 months</span>
+              <span class="plan-price"><span class="currency">₹</span>300</span>
+              <span class="plan-note">₹100 / month</span>
+            </button>
+            <button type="button" class="plan-option plan-featured" role="radio" aria-checked="false" data-plan="6" data-price="600">
+              <span class="plan-badge">Popular</span>
+              <span class="plan-duration">6 months</span>
+              <span class="plan-price"><span class="currency">₹</span>600</span>
+              <span class="plan-note">₹100 / month</span>
+            </button>
+            <button type="button" class="plan-option" role="radio" aria-checked="false" data-plan="12" data-price="999">
+              <span class="plan-duration">12 months</span>
+              <span class="plan-price"><span class="currency">₹</span>999</span>
+              <span class="plan-note">Best yearly value</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section recharge" id="recharge" aria-labelledby="recharge-title">
+        <div class="section-inner recharge-panel">
+          <h2 id="recharge-title">Complete recharge</h2>
+          <p class="section-lead">Enter your mobile number and confirm your selection.</p>
+          <form class="recharge-form" id="recharge-form" novalidate>
+            <div class="summary" id="selection-summary" aria-live="polite">
+              Select a network and plan to continue.
+            </div>
+            <label class="field">
+              <span class="field-label">Mobile number</span>
+              <input
+                type="tel"
+                id="mobile"
+                name="mobile"
+                inputmode="numeric"
+                autocomplete="tel"
+                maxlength="10"
+                pattern="[6-9][0-9]{9}"
+                placeholder="10-digit number"
+                required
+              />
+            </label>
+            <button type="submit" class="btn btn-primary btn-block" id="pay-btn" disabled>
+              Pay &amp; recharge
+            </button>
+            <p class="form-hint" id="form-hint" hidden></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><span class="logo-inline">Doont</span> — Instant mobile recharge for India.</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
