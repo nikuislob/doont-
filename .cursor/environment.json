@@ -1,0 +1,17 @@
+{
+  "name": "doont-",
+  "install": "bash .cursor/install.sh",
+  "terminals": [
+    {
+      "name": "dev",
+      "command": "bash .cursor/dev.sh",
+      "description": "Auto-detects a Vite/npm project in this branch and serves it on http://0.0.0.0:5173. Exits cleanly when the branch has no runnable dev project (e.g. empty main or a static site)."
+    }
+  ],
+  "ports": [
+    {
+      "name": "vite dev server",
+      "port": 5173
+    }
+  ]
+}
