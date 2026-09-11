@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Flight API</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>✈</text></svg>" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">✈</span>
+      <div>
+        <strong>Free Flight API</strong>
+        <small>Open GitHub sources · no API keys</small>
+      </div>
+    </div>
+    <form id="search-form" class="search">
+      <input id="query" type="text" placeholder="JFK, UAL123, N628TS, or ICAO hex" autocomplete="off" />
+      <button type="submit">Track</button>
+    </form>
+    <a class="docs" href="/docs">API docs</a>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <section>
+        <h2>Location</h2>
+        <p id="location-label">John F. Kennedy International Airport</p>
+        <label>Radius
+          <input id="radius" type="range" min="10" max="80" value="25" />
+          <span id="radius-label">25 nm</span>
+        </label>
+        <button id="geo-btn" type="button">Use my location</button>
+      </section>
+      <section>
+        <h2>Live aircraft <span id="count">0</span></h2>
+        <ul id="aircraft-list"></ul>
+      </section>
+    </aside>
+    <div id="map"></div>
+    <aside id="detail" class="detail hidden">
+      <button id="close-detail" type="button" aria-label="Close">×</button>
+      <div id="detail-body"></div>
+    </aside>
+  </main>
+
+  <footer>
+    Live traffic: <a href="https://github.com/adsbfi/opendata">adsb.fi</a>
+    · Metadata: <a href="https://www.adsbdb.com">adsbdb</a>
+    · Airports: <a href="https://github.com/davidmegginson/ourairports-data">OurAirports</a>
+    · Weather: <a href="https://aviationweather.gov/data/api/">NOAA AWC</a>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

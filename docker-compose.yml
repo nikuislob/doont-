@@ -1,0 +1,8 @@
+services:
+  flight-api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      USER_AGENT: doont-free-flight-api/1.0
+    restart: unless-stopped
